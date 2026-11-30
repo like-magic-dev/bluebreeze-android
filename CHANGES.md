@@ -1,11 +1,16 @@
+# 1.1.1
+
+**Bug fixes**
+- **Extended advertising** support is correctly computed at runtime.
+
 # 1.1.0
 
 **Breaking changes**
 - Every observable property is now a `BBObservable` instead of a `StateFlow`:
-  - `value` returns the current value, as before.
-  - `values` emits the current value and then new values. Use it if you need replay of the current 
-     value on subscription.
-  - `updates` emits only new values. Use it if you only want to subscribe to future updates.
+    - `value` returns the current value, as before.
+    - `values` emits the current value and then new values. Use it if you need replay of the current
+      value on subscription.
+    - `updates` emits only new values. Use it if you only want to subscribe to future updates.
 - Removed `BBCharacteristic.notifications`, use `data.updates` instead.
 
 **Bug fixes**

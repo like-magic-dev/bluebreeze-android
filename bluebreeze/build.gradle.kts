@@ -7,7 +7,7 @@ plugins {
     id("signing")
 }
 
-val currentVersion = "1.1.0"
+val currentVersion = "1.1.1"
 
 android {
     namespace = "dev.likemagic.bluebreeze"

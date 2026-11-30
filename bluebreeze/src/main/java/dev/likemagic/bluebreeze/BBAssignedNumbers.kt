@@ -4116,7 +4116,7 @@ object BBAssignedNumbers {
             3731 to "MIV ELECTRONICS, LTD",
             3732 to "Tactrix",
             3733 to "Viaanix, Inc.",
-            3734 to "Skeed,co,Ltd.",
+            3734 to "SCSK Corporation",
             3735 to "kokoromil Inc.",
             3736 to "Chromatic Inc.",
             3737 to "Medibound, Inc.",
@@ -4712,6 +4712,16 @@ object BBAssignedNumbers {
             4428 to "Acin Instrumenten B.V.",
             4429 to "LightingSoft AG",
             4430 to "AutoStoa LLC",
+            4431 to "Electronic Silk Road (Shenzhen) Tech Co., Ltd",
+            4432 to "Kaz USA, Inc.",
+            4433 to "MEIKO Maschinenbau GmbH & Co. KG",
+            4434 to "LIMITED LIABILITY COMPANY “SFERA TELEMATICS”",
+            4435 to "Humax",
+            4436 to "Shenzhen Jusi Artificial Intelligence Technology Co., Ltd",
+            4437 to "Atlas Technologies Limited",
+            4438 to "Dongguan Edifier Esports Technology Co., Ltd.",
+            4439 to "Springs Window Fashions, LLC",
+            4440 to "Rosenberger Hochfrequenztechnik GmbH & Co. KG",
         )
 
     }
